@@ -1,0 +1,33 @@
+# Videos y audio
+*.mp4
+*.mp3
+*.avi
+*.mov
+
+# Datasets (se pueden re-descargar desde Roboflow / regenerar)
+pothole_v2/dataset/
+pothole_v2/dataset_v2/
+*.zip
+
+# Herramientas internas
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
